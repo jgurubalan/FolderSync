@@ -1,0 +1,262 @@
+=== SCRIPT INVOKED Sun Apr 19 10:34:06 IST 2026 ===
+---- Sync started at Sun Apr 19 10:34:16 IST 2026 ----
+Running rsync: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+Transfer starting: 26 files
+
+sent 1238 bytes  received 20 bytes  306829 bytes/sec
+total size is 146592  speedup is 116.53
+SUCCESS: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+---- Sync finished at Sun Apr 19 10:34:16 IST 2026 ----
+=== SCRIPT INVOKED Sun Apr 19 10:50:54 IST 2026 ===
+---- Sync started at Sun Apr 19 10:51:04 IST 2026 ----
+Running rsync: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+Transfer starting: 26 files
+rsync(2089): error: /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository/: open: Operation not permitted
+rsync(2089): error: rsync_receiver
+rsync(2088): error: unexpected end of file
+rsync(2088): error: io_read_nonblocking
+rsync(2088): error: io_read_blocking
+rsync(2088): error: io_read_flush
+rsync(2088): error: rsync_sender
+rsync(2088): warning: child 2089 exited with status 1
+FAILED: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+---- Sync finished at Sun Apr 19 10:51:04 IST 2026 ----
+=== SCRIPT INVOKED Sun Apr 19 10:51:06 IST 2026 ===
+---- Sync started at Sun Apr 19 10:51:17 IST 2026 ----
+Running rsync: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+Transfer starting: 26 files
+rsync(2128): error: /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository/: open: Operation not permitted
+rsync(2128): error: rsync_receiver
+rsync(2127): error: unexpected end of file
+rsync(2127): error: io_read_nonblocking
+rsync(2127): error: io_read_blocking
+rsync(2127): error: io_read_flush
+rsync(2127): error: rsync_sender
+rsync(2127): warning: child 2128 exited with status 1
+FAILED: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+---- Sync finished at Sun Apr 19 10:51:17 IST 2026 ----
+=== SCRIPT INVOKED Sun Apr 19 10:56:17 IST 2026 ===
+---- Sync started at Sun Apr 19 10:56:27 IST 2026 ----
+Running rsync: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+Transfer starting: 26 files
+rsync(2390): error: /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository/: open: Operation not permitted
+rsync(2390): error: rsync_receiver
+rsync(2389): error: unexpected end of file
+rsync(2389): error: io_read_nonblocking
+rsync(2389): error: io_read_blocking
+rsync(2389): error: io_read_flush
+rsync(2389): error: rsync_sender
+rsync(2389): warning: child 2390 exited with status 1
+FAILED: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+---- Sync finished at Sun Apr 19 10:56:27 IST 2026 ----
+=== SCRIPT INVOKED Sun Apr 19 11:00:20 IST 2026 ===
+---- Sync started at Sun Apr 19 11:00:30 IST 2026 ----
+Running rsync: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+Transfer starting: 26 files
+
+sent 1238 bytes  received 20 bytes  599047 bytes/sec
+total size is 146592  speedup is 116.53
+SUCCESS: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+---- Sync finished at Sun Apr 19 11:00:30 IST 2026 ----
+=== SCRIPT INVOKED Sun Apr 19 11:01:27 IST 2026 ===
+---- Sync started at Sun Apr 19 11:01:37 IST 2026 ----
+Running rsync: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+Transfer starting: 26 files
+rsync(2887): error: /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository/: open: Operation not permitted
+rsync(2887): error: rsync_receiver
+rsync(2886): error: unexpected end of file
+rsync(2886): error: io_read_nonblocking
+rsync(2886): error: io_read_blocking
+rsync(2886): error: io_read_flush
+rsync(2886): error: rsync_sender
+rsync(2886): warning: child 2887 exited with status 1
+FAILED: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+---- Sync finished at Sun Apr 19 11:01:37 IST 2026 ----
+=== SCRIPT INVOKED Sun Apr 19 11:06:37 IST 2026 ===
+---- Sync started at Sun Apr 19 11:06:47 IST 2026 ----
+Running rsync: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+Transfer starting: 26 files
+rsync(3059): error: /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository/: open: Operation not permitted
+rsync(3059): error: rsync_receiver
+rsync(3058): error: unexpected end of file
+rsync(3058): error: io_read_nonblocking
+rsync(3058): error: io_read_blocking
+rsync(3058): error: io_read_flush
+rsync(3058): error: rsync_sender
+rsync(3058): warning: child 3059 exited with status 1
+FAILED: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+---- Sync finished at Sun Apr 19 11:06:47 IST 2026 ----
+=== SCRIPT INVOKED Sun Apr 19 11:13:48 IST 2026 ===
+---- Sync started at Sun Apr 19 11:13:58 IST 2026 ----
+Running rsync: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+Transfer starting: 27 files
+./
+.DS_Store
+sync-status.widget/
+
+sent 15679 bytes  received 54 bytes  3056 bytes/sec
+total size is 148640  speedup is 9.45
+SUCCESS: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+---- Sync finished at Sun Apr 19 11:14:04 IST 2026 ----
+=== SCRIPT INVOKED Sun Apr 19 11:23:30 IST 2026 ===
+---- Sync started at Sun Apr 19 11:23:40 IST 2026 ----
+Running rsync: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+Transfer starting: 29 files
+./
+.DS_Store
+sync-status.widget/
+sync-status.widget/.DS_Store
+sync-status.widget/index.coffee
+
+sent 23268 bytes  received 98 bytes  831530 bytes/sec
+total size is 156028  speedup is 6.68
+SUCCESS: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+---- Sync finished at Sun Apr 19 11:23:40 IST 2026 ----
+=== SCRIPT INVOKED Sun Apr 19 11:32:04 IST 2026 ===
+---- Sync started at Sun Apr 19 11:32:14 IST 2026 ----
+Running rsync: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+Transfer starting: 29 files
+sync-status.widget/
+sync-status.widget/index.coffee
+
+sent 2380 bytes  received 48 bytes  73353 bytes/sec
+total size is 155726  speedup is 64.14
+SUCCESS: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+---- Sync finished at Sun Apr 19 11:32:14 IST 2026 ----
+=== SCRIPT INVOKED Sun Apr 19 11:32:58 IST 2026 ===
+---- Sync started at Sun Apr 19 11:33:08 IST 2026 ----
+Running rsync: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+Transfer starting: 29 files
+
+sent 1390 bytes  received 20 bytes  61038 bytes/sec
+total size is 155726  speedup is 110.44
+SUCCESS: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+---- Sync finished at Sun Apr 19 11:33:08 IST 2026 ----
+=== SCRIPT INVOKED Sun Apr 19 11:35:05 IST 2026 ===
+---- Sync started at Sun Apr 19 11:35:15 IST 2026 ----
+Running rsync: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+Transfer starting: 29 files
+
+sent 1390 bytes  received 20 bytes  671428 bytes/sec
+total size is 155726  speedup is 110.44
+SUCCESS: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+---- Sync finished at Sun Apr 19 11:35:15 IST 2026 ----
+=== SCRIPT INVOKED Sun Apr 19 11:39:10 IST 2026 ===
+---- Sync started at Sun Apr 19 11:39:20 IST 2026 ----
+Running rsync: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+Transfer starting: 29 files
+ip.widget/index.coffee
+sync-status.widget/
+sync-status.widget/index.coffee
+
+sent 3884 bytes  received 70 bytes  1275483 bytes/sec
+total size is 155717  speedup is 39.38
+SUCCESS: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+---- Sync finished at Sun Apr 19 11:39:20 IST 2026 ----
+=== SCRIPT INVOKED Sun Apr 19 11:44:00 IST 2026 ===
+---- Sync started at Sun Apr 19 11:44:10 IST 2026 ----
+Running rsync: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+Transfer starting: 30 files
+.DS_Store
+sync-status.widget/
+sync-status.widget/.DS_Store
+sync-status.widget/index.coffee
+sync-status.widget/index1 copy.coffee
+
+sent 23893 bytes  received 114 bytes  5855365 bytes/sec
+total size is 156551  speedup is 6.52
+SUCCESS: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+---- Sync finished at Sun Apr 19 11:44:10 IST 2026 ----
+=== SCRIPT INVOKED Sun Apr 19 11:44:56 IST 2026 ===
+---- Sync started at Sun Apr 19 11:45:06 IST 2026 ----
+Running rsync: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+Transfer starting: 30 files
+sync-status.widget/
+sync-status.widget/index.coffee
+
+sent 2431 bytes  received 48 bytes  799677 bytes/sec
+total size is 156644  speedup is 63.19
+SUCCESS: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+---- Sync finished at Sun Apr 19 11:45:06 IST 2026 ----
+=== SCRIPT INVOKED Sun Apr 19 11:46:43 IST 2026 ===
+---- Sync started at Sun Apr 19 11:46:53 IST 2026 ----
+Running rsync: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+Transfer starting: 30 files
+sync-status.widget/
+sync-status.widget/index.coffee
+
+sent 2773 bytes  received 48 bytes  910000 bytes/sec
+total size is 156986  speedup is 55.65
+SUCCESS: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+---- Sync finished at Sun Apr 19 11:46:53 IST 2026 ----
+=== SCRIPT INVOKED Sun Apr 19 11:48:07 IST 2026 ===
+---- Sync started at Sun Apr 19 11:48:17 IST 2026 ----
+Running rsync: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+Transfer starting: 30 files
+sync-status.widget/
+sync-status.widget/index.coffee
+
+sent 2471 bytes  received 48 bytes  812580 bytes/sec
+total size is 156684  speedup is 62.20
+SUCCESS: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+---- Sync finished at Sun Apr 19 11:48:17 IST 2026 ----
+=== SCRIPT INVOKED Sun Apr 19 11:48:28 IST 2026 ===
+---- Sync started at Sun Apr 19 11:48:38 IST 2026 ----
+Running rsync: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+Transfer starting: 30 files
+sync-status.widget/
+sync-status.widget/index.coffee
+
+sent 2766 bytes  received 48 bytes  907741 bytes/sec
+total size is 156979  speedup is 55.78
+SUCCESS: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+---- Sync finished at Sun Apr 19 11:48:38 IST 2026 ----
+=== SCRIPT INVOKED Sun Apr 19 11:50:53 IST 2026 ===
+---- Sync started at Sun Apr 19 11:51:03 IST 2026 ----
+Running rsync: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+Transfer starting: 30 files
+sync-status.widget/
+sync-status.widget/index.coffee
+sync-status.widget/index1 copy.coffee
+
+sent 3737 bytes  received 70 bytes  1228064 bytes/sec
+total size is 156975  speedup is 41.23
+SUCCESS: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+---- Sync finished at Sun Apr 19 11:51:03 IST 2026 ----
+=== SCRIPT INVOKED Sun Apr 19 11:51:47 IST 2026 ===
+---- Sync started at Sun Apr 19 11:51:57 IST 2026 ----
+Running rsync: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+Transfer starting: 30 files
+sync-status.widget/
+sync-status.widget/index.coffee
+
+sent 2553 bytes  received 48 bytes  839032 bytes/sec
+total size is 157035  speedup is 60.37
+SUCCESS: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+---- Sync finished at Sun Apr 19 11:51:57 IST 2026 ----
+=== SCRIPT INVOKED Sun Apr 19 11:55:58 IST 2026 ===
+---- Sync started at Sun Apr 19 11:56:08 IST 2026 ----
+Running rsync: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+Transfer starting: 30 files
+Skip newer '.DS_Store'
+Skip newer 'sync-status.widget/.DS_Store'
+sync-status.widget/
+sync-status.widget/index.coffee
+
+sent 2553 bytes  received 48 bytes  152105 bytes/sec
+total size is 157035  speedup is 60.37
+SUCCESS: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+---- Sync finished at Sun Apr 19 11:56:08 IST 2026 ----
+=== SCRIPT INVOKED Sun Apr 19 12:05:15 IST 2026 ===
+---- Sync started at Sun Apr 19 12:05:25 IST 2026 ----
+Running rsync: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+Transfer starting: 30 files
+Skip newer '.DS_Store'
+Skip newer 'sync-status.widget/.DS_Store'
+sync-status.widget/
+sync-status.widget/index.coffee
+
+sent 2560 bytes  received 48 bytes  96236 bytes/sec
+total size is 157042  speedup is 60.22
+SUCCESS: /Users/jaygurubalan/Library/Application Support/Übersicht/widgets -> /Users/jaygurubalan/Library/Mobile Documents/com~apple~CloudDocs/GitHub Repository
+---- Sync finished at Sun Apr 19 12:05:25 IST 2026 ----
